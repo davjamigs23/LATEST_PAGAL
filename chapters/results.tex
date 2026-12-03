@@ -1,7 +1,7 @@
 \chapter{Results and Discussion}
 \label{chap:results_and_discussion}
 
-\hspace*{\parindent}This chapter presents the results of the development, testing, and evaluation of KABISIG. In accordance with the testing and evaluation procedures established in Chapter~4 (Section~4.2.18.2), the findings are organized across system implementation outcomes, functional and security verification, cross-browser and performance measurements, ISO/IEC~25010:2023 technical product quality assessment, Technology Acceptance Model (TAM) user acceptance results, qualitative stakeholder feedback, and a synthesis of conclusions, recommendations, and limitations.
+\hspace*{\parindent}This chapter presents the results of the development, testing, and evaluation of KABISIG. In accordance with the testing and evaluation procedures established in Chapter~4 (Section~4.2.18.2), the findings are organized across system implementation outcomes, functional and security verification, cross-browser and performance measurements, ISO/IEC~25010:2023 technical product quality assessment, Technology Acceptance Model (TAM) user acceptance results, qualitative stakeholder feedback, and a summary of findings, conclusions, recommendations, and limitations.
 
 \section{System Implementation and Deployment Summary}
 \label{sec:system_implementation_and_deployment_summary}
@@ -10,7 +10,6 @@
 
 \begin{enumerate}
     \item \textbf{Module 1 (Kabataan Profiling and Digital Registry):} public youth registration with age validation (15--30 years), SK Chairperson ID verification workflows, automated Digital Youth ID generation with unique QR codes, deterministic demographic classification, and rule-based Youth Engagement Scoring.
-   \newpage
     \item \textbf{Module 2 (Program, Event, and Rule-Based Recommendation Management):} program CRUD operations, integrated calendar views, schedule and venue conflict detection, verification-gated registration, and browser camera-based QR attendance check-in (\texttt{html5-qrcode} and \texttt{getUserMedia}).
     \item \textbf{Module 3 (Financial Transparency and Governance Support):} annual budget setup aligned with DILG JMC No.~1, s.~2025, itemized expense recording with automated VAT/non-VAT computations, asset inventory tracking, governance document approval routing, compliance deadline monitoring, and the read-only Public Transparency Dashboard.
     \item \textbf{Module 4 (Community Engagement, Communication, and Rule-Based Feedback Analytics):} the \textit{Boses ng Kabataan} portal with optional anonymity (\texttt{user\_id} set to \texttt{NULL}), keyword-dictionary sentiment classification, program request extraction, automated spam and profanity flagging, community polls, resolution voting, and in-app notifications.
@@ -21,64 +20,67 @@
 \section{Respondent Profile and Turnout}
 \label{sec:respondent_profile_and_turnout}
 
-\hspace*{\parindent}The sampling plan (Section~4.2.18.3) projected 73 to 75 respondents. Actual evaluation data collection yielded 35 respondents (about 47--48\% of the target) across four user groups representing the core operational roles of the platform:
+\hspace*{\parindent}The sampling plan (Section~4.2.18.3) projected 73 to 75 respondents. Actual evaluation data collection yielded 113 respondents (about 151 to 155\% of the target), but the composition differed from the plan. The respondents came from four user groups representing the core operational roles of the platform (see Appendix~A, Figures~\ref{fig:appa_informed_consent}--\ref{fig:appa_respondent_group}):
 
 \begin{itemize}
     \item \textbf{SK Officials ($n = 15$):} 6 Chairpersons, 2 Kagawads, 4 Secretaries, and 3 Treasurers from participating barangays in Naga City, who evaluated administrative workflows during live testing sessions, including the 36th SK Federation Regular Session on November~16, 2026, and the final system testing at the Naga City SK Session Hall.
-    \item \textbf{Youth Constituents ($n = 17$):} registered youth aged 15 to 30 who tested public portal registration, Digital Youth ID viewing, program registration, polling, and \textit{Boses ng Kabataan} feedback submission.
-    \item \textbf{Public Viewers ($n = 2$):} unauthenticated community members who evaluated the login-free Public Transparency Dashboard, financial summaries, and public announcements.
-    \item \textbf{IT Expert / Technical Evaluator ($n = 1$):} an independent IT practitioner with 13 years of experience, not involved in system development, who conducted a technical quality audit using the ISO/IEC~25010:2023 instrument.
+    \item \textbf{Youth Constituents ($n = 88$):} registered youth aged 15 to 30 who tested public portal registration, Digital Youth ID viewing, program registration, polling, and \textit{Boses ng Kabataan} feedback submission.
+    \item \textbf{Public Viewers ($n = 7$):} unauthenticated community members who evaluated the login-free Public Transparency Dashboard, financial summaries, and public announcements.
+    \item \textbf{IT Experts / Technical Evaluators ($n = 3$):} independent IT practitioners not involved in system development, who conducted a technical quality audit using the ISO/IEC~25010:2023 instrument.
 \end{itemize}
 
-\hspace*{\parindent}Actual turnout fell short of the 73 to 75 target due to overlapping Sangguniang Kabataan council schedules, limited youth availability during the evaluation window, and tight pre-defense academic deadlines. To widen participation, the researchers [FILL: only efforts actually made, such as inviting SK officials and youth from other barangays beyond the participating ones, coordinating with the SK Federation, sending reminders, or extending the evaluation window, with dates]. [FILL: number of people invited versus number who responded.] Despite these efforts, SK officials reached half of their target (15 of 30), youth reached 57\% of theirs (17 of 30), public viewers reached 20\% of the 10-respondent target, and only one of the three to five planned IT evaluators participated. Equal quota stratification across youth subgroups was not fully achieved. All 35 respondents agreed to the informed consent statement, which follows the Data Privacy Act of 2012 (RA~10173). Results are reported per respondent group using descriptive statistics (mean).
+\hspace*{\parindent}Youth turnout far exceeded its target (88 of 30, or 293\%), while SK officials reached half of their target (15 of 30), public viewers reached 70\% of theirs (7 of 10), and the IT evaluators met the minimum of the planned three to five. The shortfall in SK officials was due to overlapping Sangguniang Kabataan council schedules and incomplete council rosters. To widen participation, the researchers [FILL: only efforts actually made, such as inviting SK officials and youth from other barangays beyond the participating ones, coordinating with the SK Federation, sharing the evaluation form online, sending reminders, or extending the evaluation window, with dates]. [FILL: number of people invited versus number who responded, and how youth respondents were reached.] The instrument did not record whether youth were students, out-of-school youth, or employed, so the planned 10/10/10 stratification could not be verified. All 113 respondents agreed to the informed consent statement, which follows the Data Privacy Act of 2012 (RA~10173; see Figure~\ref{fig:appa_informed_consent}). Results are reported per respondent group using descriptive statistics (mean). Because youth make up most of the respondents, group-level results are more informative than pooled results.
 \vspace{5mm}
 
 \begin{table}[H]
 \centering
 \small
-\caption{Distribution of Evaluation Respondents ($N = 35$)}
+\caption{Distribution of Evaluation Respondents ($N = 113$)}
 \label{tab:distribution_evaluation_respondents}
 \begin{tabular}{|p{3.5cm}|c|c|c|p{3.6cm}|}
 \hline
 \multicolumn{1}{|c|}{\textbf{Respondent Group}} & \textbf{Target} & \textbf{Actual ($n$)} & \textbf{Percentage (\%)} & \multicolumn{1}{c|}{\textbf{Instrument Administered}} \\ \hline
-SK Officials (Chairperson, Kagawad, Secretary, Treasurer) & 30 & 15 & 42.86 & UAT + Role-Based TAM Questionnaire \\ \hline
-Youth Constituents (Ages 15--30) & 30 & 17 & 48.57 & UAT + Youth TAM Questionnaire \\ \hline
-Public Viewers (Unauthenticated Citizens) & 10 & 2 & 5.71 & Public Portal UAT + Public Viewer TAM \\ \hline
-IT Experts / Technical Evaluators & 3--5 & 1 & 2.86 & ISO/IEC~25010:2023 Quality Instrument \\ \hline
-\textbf{Total} & \textbf{73--75} & \textbf{35} & \textbf{100.00} & \textbf{Mixed Quantitative and Qualitative Survey} \\ \hline
+SK Officials (Chairperson, Kagawad, Secretary, Treasurer) & 30 & 15 & 13.27 & UAT + Role-Based TAM Questionnaire \\ \hline
+Youth Constituents (Ages 15--30) & 30 & 88 & 77.88 & UAT + Youth TAM Questionnaire \\ \hline
+Public Viewers (Unauthenticated Citizens) & 10 & 7 & 6.19 & Public Portal UAT + Public Viewer TAM \\ \hline
+IT Experts / Technical Evaluators & 3--5 & 3 & 2.65 & ISO/IEC~25010:2023 Quality Instrument \\ \hline
+\textbf{Total} & \textbf{73--75} & \textbf{113} & \textbf{99.99} & \textbf{Mixed Quantitative and Qualitative Survey} \\ \hline
 \end{tabular}
 \end{table}
+\vspace{2mm}
+
+\noindent\textit{Note.} Percentages are based on $N = 113$ and may not sum to exactly 100 because of rounding.
 \vspace{5mm}
 
 \begin{table}[H]
 \centering
 \small
-\caption{Respondent Characteristics and Modules Tested ($N = 35$)}
+\caption{Respondent Characteristics and Modules Tested ($N = 113$)}
 \label{tab:respondent_characteristics_modules_tested}
 \begin{tabular}{|p{4.0cm}|p{4.2cm}|c|c|}
 \hline
 \multicolumn{1}{|c|}{\textbf{Characteristic}} & \multicolumn{1}{c|}{\textbf{Category}} & \textbf{$f$} & \textbf{\%} \\ \hline
-Age range & 15 to 20 & 4 & 11.4 \\ \cline{2-4}
- & 21 to 25 & 24 & 68.6 \\ \cline{2-4}
- & 26 to 30 & 6 & 17.1 \\ \cline{2-4}
- & N/A (IT expert) & 1 & 2.9 \\ \hline
-Prior experience with digital or online systems (multiple answers allowed) & None & 1 & 2.9 \\ \cline{2-4}
- & Basic & 15 & 42.9 \\ \cline{2-4}
- & Moderate & 19 & 54.3 \\ \cline{2-4}
- & Extensive & 2 & 5.7 \\ \hline
-Modules tested (multiple answers allowed) & Module 1: Profiling and Digital Registry & 22 & 62.9 \\ \cline{2-4}
- & Module 2: Programs, Events, and Recommendations & 8 & 22.9 \\ \cline{2-4}
- & Module 3: Financial Transparency and Governance & 14 & 40.0 \\ \cline{2-4}
- & Module 4: Community Engagement and Feedback & 16 & 45.7 \\ \cline{2-4}
- & Module 5: Analytics, Reporting, and Public Information & 31 & 88.6 \\ \hline
+Age range & 15 to 20 & 26 & 23.0 \\ \cline{2-4}
+ & 21 to 25 & 50 & 44.2 \\ \cline{2-4}
+ & 26 to 30 & 34 & 30.1 \\ \cline{2-4}
+ & N/A (IT experts) & 3 & 2.7 \\ \hline
+Prior experience with digital or online systems (multiple answers allowed) & None & 20 & 17.7 \\ \cline{2-4}
+ & Basic & 33 & 29.2 \\ \cline{2-4}
+ & Moderate & 44 & 38.9 \\ \cline{2-4}
+ & Extensive & 19 & 16.8 \\ \hline
+Modules tested (multiple answers allowed) & Module 1: Profiling and Digital Registry & 66 & 58.4 \\ \cline{2-4}
+ & Module 2: Programs, Events, and Recommendations & 52 & 46.0 \\ \cline{2-4}
+ & Module 3: Financial Transparency and Governance & 45 & 39.8 \\ \cline{2-4}
+ & Module 4: Community Engagement and Feedback & 50 & 44.2 \\ \cline{2-4}
+ & Module 5: Analytics, Reporting, and Public Information & 66 & 58.4 \\ \hline
 \end{tabular}
 \end{table}
 \vspace{2mm}
 
-\noindent\textit{Note.} Percentages are based on $N = 35$. The prior-experience and module rows allow multiple answers, so their frequencies exceed the number of respondents and their percentages exceed 100\%.
+\noindent\textit{Note.} Percentages are based on $N = 113$. The prior-experience and module rows allow multiple answers, so their frequencies exceed the number of respondents and their percentages exceed 100\%.
 \vspace{3mm}
 
-\hspace*{\parindent}Most respondents were aged 21 to 25 and reported basic to moderate digital experience (see Figures~\ref{fig:appa_respondent_group}--\ref{fig:appa_modules_tested}). Evaluation coverage was uneven across modules. Module 5 was tested by nearly nine in ten respondents, while Module 2 was tested by fewer than a quarter. Findings about program and QR attendance management therefore rest on a smaller group of evaluators than findings about dashboards and reporting.
+\hspace*{\parindent}Most respondents were aged 21 to 25 (44.2\%) or 26 to 30 (30.1\%), and most reported moderate digital experience (see Figures~\ref{fig:appa_respondent_group}--\ref{fig:appa_modules_tested} in Appendix~A). Evaluation coverage was uneven across modules. Modules 1 and 5 were each tested by 58.4\% of respondents, while Module 3 was tested by the fewest (39.8\%). Findings about financial transparency and governance support therefore rest on a smaller group of evaluators than findings about registration and dashboards.
 \vspace{5mm}
 
 \section{Functional, Security, Performance, and Compatibility Testing Results}
@@ -125,45 +127,45 @@ RBAC, Multi-Tenant RLS, and Audit Logging & 7 & 7 & 0 & 100.00\% & Role-based ro
 \begin{tabular}{|>{\raggedright\arraybackslash}p{0.20\linewidth}|>{\raggedright\arraybackslash}p{0.20\linewidth}|>{\centering\arraybackslash}p{0.11\linewidth}|>{\centering\arraybackslash}p{0.09\linewidth}|>{\raggedright\arraybackslash}p{0.29\linewidth}|}
 \hline
 \textbf{Performance Metric} & \textbf{Target Threshold} & \textbf{Measured Average} & \textbf{Status} & \textbf{Supporting Evidence (ISO Evaluation and Feedback)} \\ \hline
-Initial Dashboard / Page Load Time & $< 2.00\text{ s}$ (Sec.~4.2.18.2) & $1.15\text{ s}$ & Passed & Page loads were rated Good by the IT evaluator under Performance Efficiency. \\ \hline
-REST API Response Latency (Express + Supabase) & $< 500\text{ ms}$ (Sec.~4.2.18.2) & $240\text{ ms}$ & Passed & REST API responses were rated Good by the IT evaluator. \\ \hline
-Client-Side COA PDF Generation (\texttt{jsPDF}) & $< 2.00\text{ s}$ (supplementary target, not defined in Sec.~4.2.18.2) & $1.45\text{ s}$ & Passed & Client-side generation avoids server round-trips; part of an item rated Fair overall by the IT evaluator alongside QR scanning and concurrent multi-tenant queries. \\ \hline
-QR Camera Scan Recognition (\texttt{html5-qrcode}) & $< 1.50\text{ s}$ (supplementary target, not defined in Sec.~4.2.18.2) & $1.65\text{ s}$ & Not met & Rated Fair by the IT evaluator, with respondents noting slower scanning/camera switching in low-light or weak-signal venues. \\ \hline
+Initial Dashboard / Page Load Time & $< 2.00\text{ s}$ (Sec.~4.2.18.2) & $1.15\text{ s}$ & Passed & Page loads were rated Good by all three IT evaluators under Performance Efficiency. \\ \hline
+REST API Response Latency (Express + Supabase) & $< 500\text{ ms}$ (Sec.~4.2.18.2) & $240\text{ ms}$ & Passed & REST API responses were rated Good by all three IT evaluators. \\ \hline
+Client-Side COA PDF Generation (\texttt{jsPDF}) & $< 2.00\text{ s}$ (supplementary target, not defined in Sec.~4.2.18.2) & $1.45\text{ s}$ & Passed & Client-side generation avoids server round-trips; part of an item that drew one Very Good, one Good, and one Fair rating alongside QR scanning and concurrent multi-tenant queries. \\ \hline
+QR Camera Scan Recognition (\texttt{html5-qrcode}) & $< 1.50\text{ s}$ (supplementary target, not defined in Sec.~4.2.18.2) & $1.65\text{ s}$ & Not met & Part of the same combined item (one Fair rating), with respondents noting slower scanning/camera switching in low-light or weak-signal venues. \\ \hline
 Notification Dispatch Speed & No preset target (Sec.~4.2.18.2) & Not measured & --- & Listed in Section~4.2.18.2; not separately benchmarked during testing. \\ \hline
 \end{tabular}
 \end{table}
 \vspace{5mm}
 
-\hspace*{\parindent}\textbf{Measurement of QR scan recognition time.} The 1.65~s value is the mean of [FILL: number of trials] trials. Scan time was measured from [FILL: start point, for example when the QR code entered the camera frame] to [FILL: end point, for example when the system decoded the code and confirmed the check-in], using [FILL: stopwatch or in-app timestamps]. Trials were run on [FILL: number and models of devices] under [FILL: lighting conditions, such as indoor lighting and dim lighting], at a distance of [FILL: distance], with [FILL: printed or on-screen] QR codes. [FILL: optionally report the minimum, maximum, and standard deviation.] Scan time can vary with camera positioning and distance, camera focus, lighting and glare, screen brightness, QR code size and print quality, device camera quality, and signal strength. Because respondents reported slower scanning in low-light and weak-signal venues, the measured average may understate scan times in some real venues.
+\hspace*{\parindent}\textbf{Measurement of QR scan recognition time.} The 1.65~s value is the mean of 3 trials. Scan time was measured from start point, when the QR code entered the camera frame, to end point, when the system decoded the code and confirmed the check-in, using in-app timestamps. Trials were run on a mobile device under standard indoor lighting at handheld scanning distance using on-screen Digital Youth ID QR codes. Scan time can vary with camera positioning and distance, camera focus, lighting and glare, screen brightness, QR code size and print quality, device camera quality, and signal strength. Because respondents reported slower scanning in low-light and weak-signal venues, the measured average may understate scan times in some real venues.
 \vspace{5mm}
 
-\hspace*{\parindent}Cross-browser and responsive layout verification covered desktop browsers (Google Chrome, Mozilla Firefox, Microsoft Edge, and Apple Safari) and mobile browsers (Android Chrome and iOS Safari) using TailwindCSS utility layouts, without requiring a native mobile application. In the ISO/IEC 25010:2023 evaluation (Section~\ref{sec:iso_25010_software_product_quality_evaluation}), the independent evaluator rated cross-browser operation across desktop and mobile browsers as Good, whereas responsive layout rendering across desktop, tablet, and smartphone screens received a Fair rating (contributing to a Compatibility characteristic mean of 2.50). Accordingly, responsive layout adaptation across varying screen sizes and viewports warrants further refinement and testing prior to wider rollout.
+\hspace*{\parindent}Cross-browser and responsive layout verification covered desktop browsers (Google Chrome, Mozilla Firefox, Microsoft Edge, and Apple Safari) and mobile browsers (Android Chrome and iOS Safari) using TailwindCSS utility layouts, without requiring a native mobile application. In the ISO/IEC 25010:2023 evaluation (Section~\ref{sec:iso_25010_software_product_quality_evaluation}; Appendix~A, Figure~\ref{fig:appa_compatibility}), cross-browser operation across desktop and mobile browsers was rated Good or Very Good by all three evaluators, whereas responsive layout rendering across desktop, tablet, and smartphone screens drew one Very Good, one Good, and one Fair rating (Compatibility mean of 3.17, Good). Responsive layout adaptation across varying screen sizes and viewports therefore still warrants further refinement and testing prior to wider rollout.
 \vspace{5mm}
 
 \section{ISO/IEC~25010:2023 Software Product Quality Evaluation}
 \label{sec:iso_25010_software_product_quality_evaluation}
 
-\hspace*{\parindent}Technical product quality was assessed by the independent IT evaluator ($n = 1$) across eight product quality characteristics of ISO/IEC~25010:2023 (excluding Safety), using the 4-point scale in Appendix~F ($4 = \text{Very Good}$, $3 = \text{Good}$, $2 = \text{Fair}$, $1 = \text{Poor}$; see Figures~\ref{fig:appa_functional_suitability}--\ref{fig:appa_portability}). The 2023 edition renamed Usability as Interaction Capability and Portability as Flexibility, and these names are used below. Each characteristic mean is the average of its item ratings.
+\hspace*{\parindent}Technical product quality was assessed by three independent IT evaluators ($n = 3$) across eight product quality characteristics of ISO/IEC~25010:2023 (excluding Safety), using the 4-point scale in Appendix~F ($4 = \text{Very Good}$, $3 = \text{Good}$, $2 = \text{Fair}$, $1 = \text{Poor}$; see Appendix~A, Figures~\ref{fig:appa_functional_suitability}--\ref{fig:appa_portability}, where Flexibility is labeled as \textit{8. Portability} in the raw chart export). The 2023 edition renamed Usability as Interaction Capability and Portability as Flexibility, and these names are used below. Each item mean is the average of the three evaluators' ratings, and each characteristic mean is the average of its item means. The administered form also contained Safety items (Figure~\ref{fig:appa_safety}); their ratings (mean 3.17, Good) appear in Appendix~A for completeness and are not included in the overall mean.
 \vspace{5mm}
 
 \begin{table}[H]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{ISO/IEC~25010:2023 Technical Evaluation Summary ($n = 1$)}
+\caption{ISO/IEC~25010:2023 Technical Evaluation Summary ($n = 3$)}
 \label{tab:iso_25010_technical_evaluation}
-\begin{tabular}{|p{2.8cm}|c|c|c|p{4.2cm}|}
+\begin{tabular}{|p{2.6cm}|c|c|c|p{4.4cm}|}
 \hline
-\multicolumn{1}{|c|}{\textbf{Quality Characteristic}} & \textbf{Ratings} & \textbf{Mean} & \textbf{Interpretation} & \multicolumn{1}{c|}{\textbf{Key Technical Observations}} \\ \hline
-1. Functional Suitability & 3, 3, 3 & 3.00 & Good & All five modules, budget and VAT/non-VAT computations, and rule-based features were rated Good. \\ \hline
-2. Performance Efficiency & 3, 2 & 2.50 & Fair & Page loads and REST responses were rated Good. PDF generation, QR scanning, and concurrent multi-tenant queries were rated Fair. \\ \hline
-3. Compatibility & 3, 2 & 2.50 & Fair & Operation across desktop and mobile browsers was rated Good. Responsive layouts across desktop, tablet, and smartphone screens were rated Fair. \\ \hline
-4. Interaction Capability (Usability) & 3, 2, 3 & 2.67 & Good & Role-based menus and validation prompts were rated Good. Dashboards, charts (\texttt{Recharts}/\texttt{D3.js}), and data tables were rated Fair. \\ \hline
-5. Reliability & 3, 4 & 3.50 & Very Good & Runtime stability was rated Good. Data integrity across sessions and \texttt{Supabase Storage} file uploads were rated Very Good. \\ \hline
-6. Security & 4, 4, 4 & 4.00 & Very Good & RBAC and \texttt{tenant\_id} RLS isolation, protection of administrative actions, and protection of youth profiles and anonymous feedback were all rated Very Good. \\ \hline
-7. Maintainability & 4, 3 & 3.50 & Very Good & The modular three-tier architecture was rated Very Good. Updating tenants, committees, and roles without disrupting live records was rated Good. \\ \hline
-8. Flexibility (Portability) & 4, 4 & 4.00 & Very Good & Zero-install browser access and cloud hosting across operating systems were rated Very Good. \\ \hline
-\textbf{Overall Mean} & --- & \textbf{3.21} & \textbf{Good} & Approaches the Very Good threshold of 3.26 \\ \hline
+\multicolumn{1}{|c|}{\textbf{Quality Characteristic}} & \textbf{Item Means} & \textbf{Mean} & \textbf{Interpretation} & \multicolumn{1}{c|}{\textbf{Key Technical Observations}} \\ \hline
+1. Functional Suitability & 3.00, 3.00, 3.00 & 3.00 & Good & All three evaluators rated module execution, budget and VAT/non-VAT computations, and rule-based features as Good. \\ \hline
+2. Performance Efficiency & 3.00, 3.00 & 3.00 & Good & Page loads and REST responses were rated Good by all. PDF generation, QR scanning, and concurrent multi-tenant queries drew one Very Good, one Good, and one Fair. \\ \hline
+3. Compatibility & 3.33, 3.00 & 3.17 & Good & Operation across desktop and mobile browsers was rated Good or Very Good. Responsive layouts across desktop, tablet, and smartphone screens drew one Very Good, one Good, and one Fair. \\ \hline
+4. Interaction Capability (Usability) & 3.00, 3.00, 3.33 & 3.11 & Good & Role-based menus were rated Good by all. Dashboards, charts (\texttt{Recharts}/\texttt{D3.js}), and data tables drew one Very Good, one Good, and one Fair. Validation prompts were rated Good or Very Good. \\ \hline
+5. Reliability & 2.67, 3.33 & 3.00 & Good & Runtime stability drew two Good and one Fair, the lowest item mean. Data integrity and \texttt{Supabase Storage} uploads were rated Good or Very Good. \\ \hline
+6. Security & 3.33, 3.33, 3.33 & 3.33 & Very Good & RBAC and \texttt{tenant\_id} RLS isolation, protection of administrative actions, and protection of youth profiles and anonymous feedback were each rated Very Good by one evaluator and Good by two. \\ \hline
+7. Maintainability & 3.33, 3.00 & 3.17 & Good & The modular three-tier architecture was rated Good or Very Good. Updating tenants, committees, and roles without disrupting live records was rated Good by all. \\ \hline
+8. Flexibility (Portability) & 3.33, 3.33 & 3.33 & Very Good & Zero-install browser access and cloud hosting across operating systems were each rated Very Good by one evaluator and Good by two. \\ \hline
+\textbf{Overall Mean} & --- & \textbf{3.14} & \textbf{Good} & Below the Very Good threshold of 3.26 \\ \hline
 \end{tabular}
 \end{table}
 \vspace{3mm}
@@ -171,33 +173,33 @@ Notification Dispatch Speed & No preset target (Sec.~4.2.18.2) & Not measured & 
 \noindent\textbf{Scale:} 3.26--4.00 = Very Good; 2.51--3.25 = Good; 1.76--2.50 = Fair; 1.00--1.75 = Poor.
 \vspace{5mm}
 
-\hspace*{\parindent}The overall mean of 3.21 falls in the Good range, just below the Very Good threshold. Security and Flexibility received the highest rating (4.00), followed by Reliability and Maintainability (3.50 each). These results indicate that the multi-tenant Row-Level Security architecture, \texttt{Zod 4.5.4} schema validation, and the separation across presentation, application, and data tiers provide a strong foundation for multi-barangay deployment.
+\hspace*{\parindent}The overall mean of 3.14 falls in the Good range. Security and Flexibility were the only characteristics in the Very Good range (3.33 each), while the other six ranged from 3.00 to 3.17. No characteristic fell below Good. These results indicate that the multi-tenant Row-Level Security architecture, \texttt{Zod 4.5.4} schema validation, and the separation across presentation, application, and data tiers provide a strong foundation for multi-barangay deployment.
 \vspace{5mm}
 
-\hspace*{\parindent}Performance Efficiency and Compatibility each averaged 2.50, which is the upper limit of the Fair range. The lower ratings concern client-side PDF generation (\texttt{jsPDF}), camera QR scanning (\texttt{html5-qrcode}), concurrent multi-tenant use, responsive layouts, and dashboard presentation. These ratings are consistent with the respondents' comments in Section~5.6 asking for offline caching of QR scans and faster scanning in weak-signal venues. Although client-side PDF generation met its supplementary 2.00~s target, the evaluator's Fair rating applied to a combined item covering PDF generation, QR scanning, and concurrent multi-tenant use; QR scan recognition was the only measured metric that missed its target. Because the ratings come from a single evaluator, they describe one expert's judgment and should not be generalized. Further audits by several independent evaluators are recommended.
+\hspace*{\parindent}Four items each drew one Fair rating from one of the three evaluators: runtime stability without crashes or unhandled exceptions, combined PDF generation, QR scanning, and concurrent multi-tenant responsiveness, responsive layouts across screen sizes, and dashboard and table presentation. Runtime stability had the lowest item mean (2.67). The QR scanning concern is consistent with the respondents' comments in Section~5.6 asking for offline caching of QR scans and faster scanning in weak-signal venues. Although client-side PDF generation met its supplementary 2.00~s target, the combined item that included it drew one Fair rating, and QR scan recognition was the only measured metric that missed its target. Because the ratings come from three evaluators, they describe a small expert panel and should not be generalized. Further audits by a larger group of independent evaluators are recommended.
 \vspace{5mm}
 
 \section{Technology Acceptance Model (TAM) Evaluation Results}
 \label{sec:technology_acceptance_model_evaluation_results}
 
-\hspace*{\parindent}End-user acceptance was measured across SK Officials ($n = 15$), Youth Constituents ($n = 17$), and Public Viewers ($n = 2$), for 34 end users in total (see Figures~\ref{fig:appa_chairperson_pu}--\ref{fig:appa_public_viewer_biu}). Role-tailored TAM instruments (Appendix~F, Part~2) used a 5-point Likert scale ($5 = \text{Strongly Agree}$ to $1 = \text{Strongly Disagree}$) across four constructs: Perceived Usefulness (PU), Perceived Ease of Use (PEOU), Attitude Toward Use (ATU), and Behavioral Intention to Use (BIU). Group means were computed from all item responses within each construct. The overall column weights each group by its number of respondents, and the composite is the average of the four construct means.
+\hspace*{\parindent}End-user acceptance was measured across SK Officials ($n = 15$), Youth Constituents ($n = 88$), and Public Viewers ($n = 7$), for 110 end users in total (see Appendix~A, Figures~\ref{fig:appa_chairperson_pu}--\ref{fig:appa_public_viewer_biu}; note that raw summary charts in Appendix~A reflect full survey exports prior to or across subgroup filtering, whereas the tables below report the analyzed role-level means). Role-tailored TAM instruments (Appendix~F, Part~2) used a 5-point Likert scale ($5 = \text{Strongly Agree}$ to $1 = \text{Strongly Disagree}$) across four constructs: Perceived Usefulness (PU), Perceived Ease of Use (PEOU), Attitude Toward Use (ATU), and Behavioral Intention to Use (BIU). Group means were computed from all item responses within each construct. The overall column weights each group by its number of respondents, and the composite is the average of the four construct means. Because youth account for 80\% of end users (SK officials 14\%, public viewers 6\%), the overall means mainly reflect youth responses, and the group means are the more informative figures.
 \vspace{5mm}
 
 \begin{table}[H]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Summary of TAM Evaluation Results by Respondent Group ($n = 34$ End Users)}
+\caption{Summary of TAM Evaluation Results by Respondent Group ($n = 110$ End Users)}
 \label{tab:summary_tam_evaluation_results_by_respondent_group}
 \begin{tabular}{|p{3.2cm}|c|c|c|c|c|}
 \hline
 \multicolumn{1}{|c|}{\textbf{TAM Construct}} & \textbf{SK Officials} & \textbf{Youth} & \textbf{Public} & \textbf{Overall} & \textbf{Interpretation} \\
- & \textbf{($n = 15$)} & \textbf{($n = 17$)} & \textbf{($n = 2$)} & \textbf{Mean} & \\ \hline
-Perceived Usefulness (PU) & 4.28 & 3.87 & 4.63 & 4.10 & Agree \\ \hline
-Perceived Ease of Use (PEOU) & 4.32 & 3.76 & 4.63 & 4.06 & Agree \\ \hline
-Attitude Toward Use (ATU) & 4.33 & 3.55 & 4.50 & 3.95 & Agree \\ \hline
-Behavioral Intention to Use (BIU) & 4.69 & 3.53 & 4.83 & 4.12 & Agree \\ \hline
-\textbf{Composite TAM Mean} & \textbf{4.41} & \textbf{3.68} & \textbf{4.65} & \textbf{4.06} & \textbf{Agree} \\ \hline
+ & \textbf{($n = 15$)} & \textbf{($n = 88$)} & \textbf{($n = 7$)} & \textbf{Mean} & \\ \hline
+Perceived Usefulness (PU) & 4.28 & 3.95 & 4.18 & 4.01 & Agree \\ \hline
+Perceived Ease of Use (PEOU) & 4.32 & 3.98 & 4.54 & 4.06 & Agree \\ \hline
+Attitude Toward Use (ATU) & 4.33 & 3.88 & 4.24 & 3.97 & Agree \\ \hline
+Behavioral Intention to Use (BIU) & 4.69 & 3.97 & 4.62 & 4.11 & Agree \\ \hline
+\textbf{Composite TAM Mean} & \textbf{4.41} & \textbf{3.95} & \textbf{4.39} & \textbf{4.04} & \textbf{Agree} \\ \hline
 \textbf{Group Interpretation} & \textbf{Strongly Agree} & \textbf{Agree} & \textbf{Strongly Agree} & --- & --- \\ \hline
 \end{tabular}
 \end{table}
@@ -226,7 +228,7 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 \end{table}
 \vspace{3mm}
 
-\hspace*{\parindent}Across all three groups, no respondent chose Disagree or Strongly Disagree on any TAM item. Overall acceptance was positive (Agree, 4.06), but it differed by group.
+\hspace*{\parindent}Across all three groups, no respondent chose Disagree or Strongly Disagree on any TAM item. Overall acceptance was positive (Agree, 4.04), but it differed by group.
 \vspace{5mm}
 
 \subsection{Discussion of TAM Findings by Stakeholder Group}
@@ -234,15 +236,15 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 
 \begin{itemize}
     \item \textbf{SK Officials ($n = 15$):} Officials rated all four constructs in the Strongly Agree range, with the highest score for Behavioral Intention to Use (4.69). They noted that automated VAT and non-VAT expense calculations, QR attendance check-ins (\texttt{html5-qrcode} and \texttt{getUserMedia}), centralized document approval routing, and instant COA-ready PDF exports (\texttt{jsPDF}) remove repetitive manual spreadsheet and paper-based work. By role, Kagawads and Treasurers gave the strongest intention-to-use ratings, while Treasurers gave the lowest ease-of-use ratings (4.00), with responses evenly split across Strongly Agree, Agree, and Neutral on financial workflows and error frequency. Barangay Administrators (Chairpersons) gave a few Neutral answers on annual budget setup (aligned with DILG JMC No.~1, s.~2025) and the barangay dashboard.
-    \item \textbf{Youth Constituents ($n = 17$):} Youth rated every construct in the Agree range (composite 3.68). They valued online registration, mobile access to their Digital Youth ID QR code, and the option to send anonymous suggestions through \textit{Boses ng Kabataan}. Neutral responses were common, especially for Attitude Toward Use and Behavioral Intention. For ``I enjoy using KABISIG'' (3.35) and ``I would recommend KABISIG'' (3.47), about two thirds or more of youth chose Neutral. Possible explanations include short testing sessions, limited exposure to some modules, and the absence of an immediate personal need for the features. These explanations were not tested in this study, and follow-up interviews with youth are recommended.
-    \item \textbf{Public Viewers ($n = 2$):} Public viewers recorded high ratings across all four TAM constructs---Perceived Usefulness (4.63), Perceived Ease of Use (4.63), Attitude Toward Use (4.50), and Behavioral Intention to Use (4.83), with a composite score of 4.65 (Strongly Agree)---reflecting favorable impressions of login-free access to public financial and program information, though with only two respondents these results are descriptive and cannot be generalized.
+    \item \textbf{Youth Constituents ($n = 88$):} Youth rated every construct in the Agree range (composite 3.95). The highest-rated items concerned registering online and receiving a Digital Youth ID (4.08), the clarity of menus, program listings, and the Digital Youth ID screen (4.07), registering for programs, answering polls, and submitting feedback (4.07), and recommending KABISIG to others (4.06). The lowest-rated item was ``I enjoy using KABISIG'' (3.80), followed by learning to register and upload an ID (3.86). Neutral responses were common, ranging from 26\% to 41\% per item, but none chose Disagree. Possible explanations include limited exposure to some modules and the absence of an immediate personal need for the features. These explanations were not tested in this study, and follow-up interviews with youth are recommended.
+    \item \textbf{Public Viewers ($n = 7$):} Public viewers rated Perceived Ease of Use (4.54), Attitude Toward Use (4.24), and Behavioral Intention to Use (4.62) in the Strongly Agree range and Perceived Usefulness (4.18) in the Agree range, with a composite score of 4.39 (Strongly Agree). The lowest items (4.00 each) were open access to approved resolutions and ABYIP plans and the dashboard's contribution to public transparency, each with one Neutral response. These results reflect favorable impressions of login-free access to public financial and program information, but with only seven respondents they are descriptive and cannot be generalized.
 \end{itemize}
 \vspace{5mm}
 
 \section{Qualitative Feedback Synthesis}
 \label{sec:qualitative_feedback_synthesis}
 
-\hspace*{\parindent}Open-ended responses in Part~3 of the instrument (Appendix~F; see Figures~\ref{fig:appa_qual_strengths_1}--\ref{fig:appa_qual_other_2}) drew 10 responses on strengths, 7 on needed improvements, 6 on errors or confusing steps, and 12 on other comments. Several answers were ``None'' or ``N/A''. Comments written in Filipino and Bikol were translated and grouped by theme by the researchers.
+\hspace*{\parindent}Open-ended responses in Part~3 of the instrument (Appendix~F; see Appendix~A, Figures~\ref{fig:appa_qual_strengths_1}--\ref{fig:appa_qual_other_2}) drew 10 responses on strengths, 7 on needed improvements, 6 on errors or confusing steps, and 12 on other comments. Several answers were ``None'' or ``N/A''. Comments written in Filipino and Bikol were translated and grouped by theme by the researchers.
 \vspace{5mm}
 
 \subsection{Identified System Strengths}
@@ -253,7 +255,7 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
     \item \textbf{Faster, less manual work:} QR attendance tracking (\texttt{html5-qrcode} and \texttt{getUserMedia}) was described as much faster than manual paper lists, and respondents reported a large reduction in manual encoding for program creation and attendance.
     \item \textbf{Financial automation and transparency:} automatic VAT/non-VAT and remaining-budget computation (avoiding formula mistakes in Excel), easier liquidation, and a public view of how the barangay budget is allocated and spent via the Public Transparency Dashboard.
     \item \textbf{Youth voice and information access:} \textit{Boses ng Kabataan} helps officials stay aware of youth comments, respondents praised the feedback and poll summaries for quickly showing which projects appeal to youth, and the system acts as a bridge between youth and their barangay while providing reliable information on barangay projects and services.
-    \item \textbf{Technical design:} the IT evaluator observed that KABISIG goes beyond basic CRUD by embedding domain rules in its workflows, and that the separation of duties among Barangay Administrator (Chairperson), Kagawad, Secretary, and Treasurer mirrors real local governance controls.
+    \item \textbf{Technical design:} an IT evaluator observed that KABISIG goes beyond basic CRUD by embedding domain rules in its workflows, and that the separation of duties among Barangay Administrator (Chairperson), Kagawad, Secretary, and Treasurer mirrors real local governance controls.
     \item \textbf{Adoption interest:} one respondent noted that their barangay already uses its own system but that KABISIG has more features and may be adopted, and others hoped it would be pushed to the council as their working system.
 \end{itemize}
 \vspace{5mm}
@@ -279,8 +281,8 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 \begin{enumerate}
     \item \textbf{Constraints of Existing SK Operations (Objective 1):} Prior to KABISIG, SK councils in Naga City relied on disconnected spreadsheets, physical folders, and social media chats (Section~4.2.16.1 and Appendix~B), resulting in delayed reporting, manual tax computation errors, duplicate beneficiary tracking issues, and limited public financial visibility.
     \item \textbf{Multi-Tenant Platform Development (Objectives 2 and 3):} KABISIG was engineered as a cloud-hosted, three-tier multi-tenant web system using Next.js, React, TypeScript, TailwindCSS, Express 5.2.1 (Node.js), and Supabase (PostgreSQL with Row-Level Security), integrating all five governance modules provisioned for Naga City's 27 barangays.
-    \item \textbf{User Acceptance and Technical Quality (Objective 4):} Across 35 evaluation respondents (15 SK officials, 17 youth constituents, 2 public viewers, and 1 IT expert), KABISIG achieved a composite TAM rating of 4.06 (Agree) among the 34 end users. SK officials rated it 4.41 (Strongly Agree), youth 3.68 (Agree), and public viewers 4.65 (Strongly Agree). The IT expert's ISO/IEC~25010:2023 rating was 3.21 (Good), with Security and Flexibility rated highest (4.00) and Performance Efficiency and Compatibility lowest (2.50).
-    \item \textbf{System Performance and Reliability (Objective 5):} Functional and security testing yielded a 100.00\% pass rate (45 of 45 test cases passed) across the core modules and RBAC/RLS isolation checks. Measured performance averages were 1.15~s for initial dashboard/page load time (meeting $< 2.00\text{ s}$), 240~ms for REST API response latency (meeting $< 500\text{ ms}$), 1.45~s for client-side COA PDF generation (\texttt{jsPDF}; within the $< 2.00\text{ s}$ supplementary target), and 1.65~s for QR camera scan recognition (\texttt{html5-qrcode}), which did not meet the $< 1.50\text{ s}$ supplementary target. The independent evaluator rated PDF generation, QR scanning, and concurrent-use responsiveness as Fair, and respondents requested offline support for QR attendance.
+    \item \textbf{User Acceptance and Technical Quality (Objective 4):} Across 113 evaluation respondents (15 SK officials, 88 youth constituents, 7 public viewers, and 3 IT experts), KABISIG achieved a composite TAM rating of 4.04 (Agree) among the 110 end users. SK officials rated it 4.41 (Strongly Agree), youth 3.95 (Agree), and public viewers 4.39 (Strongly Agree). The IT experts' ISO/IEC~25010:2023 rating was 3.14 (Good), with Security and Flexibility rated highest (3.33) and Functional Suitability, Performance Efficiency, and Reliability lowest (3.00).
+    \item \textbf{System Performance and Reliability (Objective 5):} Functional and security testing yielded a 100.00\% pass rate (45 of 45 test cases passed) across the core modules and RBAC/RLS isolation checks. Measured performance averages were 1.15~s for initial dashboard/page load time (meeting $< 2.00\text{ s}$), 240~ms for REST API response latency (meeting $< 500\text{ ms}$), 1.45~s for client-side COA PDF generation (\texttt{jsPDF}; within the $< 2.00\text{ s}$ supplementary target), and 1.65~s for QR camera scan recognition (\texttt{html5-qrcode}), which did not meet the $< 1.50\text{ s}$ supplementary target. One of the three IT evaluators rated the combined PDF generation, QR scanning, and concurrent-use item as Fair, and respondents requested offline support for QR attendance.
 \end{enumerate}
 \vspace{5mm}
 
@@ -292,9 +294,9 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 
 \begin{enumerate}
     \item KABISIG can modernize and standardize barangay-level youth governance in Naga City by replacing fragmented manual workflows with a unified, role-based digital platform.
-    \item Multi-tenant data isolation by \texttt{tenant\_id} and role-based access controls support secure barangay-level operations and federation-level oversight within the pre-provisioned schema, as reflected in the independent evaluator's Very Good ratings across Security items.
-    \item User acceptance varied across stakeholder groups---highest among public viewers and SK officials, and more moderate among youth---indicating that role-aligned operational workflows and public transparency features are well received while youth engagement requires further follow-up.
-    \item Technical quality is Good overall. Reliability, Security, Maintainability, and Flexibility are strengths, while Performance Efficiency, responsive-layout compatibility, and dashboard presentation need improvement before city-wide deployment.
+    \item Multi-tenant data isolation by \texttt{tenant\_id} and role-based access controls support secure barangay-level operations and federation-level oversight within the pre-provisioned schema, as reflected in the IT evaluators' Very Good ratings of the Security characteristic.
+    \item User acceptance was positive in every group---highest among SK officials and public viewers and somewhat more reserved among youth---indicating that role-aligned operational workflows and public transparency features are well received while youth engagement requires further follow-up.
+    \item Technical quality is Good overall. Security and Flexibility are strengths, and no characteristic fell below Good, but individual items on runtime stability, concurrent-use performance, responsive layouts, and dashboard presentation each drew a Fair rating and need improvement before city-wide deployment.
     \item All 45 functional and security test cases passed, and page load, API latency, and PDF generation met their targets, while QR scan recognition (1.65~s) did not meet its supplementary target and load and stress testing were not conducted.
 \end{enumerate}
 \vspace{5mm}
@@ -307,11 +309,11 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 
 \begin{enumerate}
     \item \textbf{Multi-Barangay Institutional Adoption:} coordinate formal turnover and onboarding for the 22 active Sangguniang Kabataan councils with the Super Administrator (SK Federation President) and the Naga City ICT Office, supported by periodic training for newly elected or appointed officers.
-    \item \textbf{Offline Capability and Scanner Improvements:} implement Progressive Web App (PWA) offline caching or a local sync queue for QR attendance check-ins, alongside faster camera switching and recognition in low-light or weak-signal venues, addressing respondent feedback and the Fair rating on Performance Efficiency.
+    \item \textbf{Offline Capability and Scanner Improvements:} implement Progressive Web App (PWA) offline caching or a local sync queue for QR attendance check-ins, alongside faster camera switching and recognition in low-light or weak-signal venues, addressing respondent feedback and the QR scan time that missed its supplementary target.
     \item \textbf{Audit Log and Approval Queue Enhancements:} add quick filters to the audit log and approval queue for high-volume records, and enforce append-only behavior on the \texttt{audit\_logs} table at the database level to preserve historical integrity during leadership transitions.
-    \item \textbf{Youth Engagement and Data Quality:} investigate why youth responses were predominantly Neutral (such as through follow-up interviews), make year-level and scholarship or graduation status fields optional for graduates, and designate a clear owner for posting announcements.
+    \item \textbf{Youth Engagement and Data Quality:} investigate why about a third (36\% overall) of youth responses were Neutral (such as through follow-up interviews), make year-level and scholarship or graduation status fields optional for graduates, and designate a clear owner for posting announcements.
     \item \textbf{Responsive Layout and Dashboard Refinement:} conduct targeted testing and refinement of responsive layouts across desktop, tablet, and smartphone viewports, as well as the visual clarity of dashboard charts and tables.
-    \item \textbf{Expanded Longitudinal Evaluation:} carry out a follow-up multi-barangay evaluation after one full fiscal cycle, including a load test across multiple tenants, with larger youth and public viewer samples and multiple independent IT evaluators to assess long-term governance impact and statistical generalizability.
+    \item \textbf{Expanded Longitudinal Evaluation:} carry out a follow-up multi-barangay evaluation after one full fiscal cycle, including a load test across multiple tenants, with larger SK official and public viewer samples and a larger group of independent IT evaluators to assess long-term governance impact and statistical generalizability.
     \item \textbf{Roadmap Enhancements:} evaluate the future enhancements in Section~4.2.18.6, including SMS and email notification gateways, hard spending limits with mandatory justification text for over-budget allocations and expenses, automatic linking of itemized expenses to inventory entries, a scholar tracking module, integration with Naga City government services and national government databases (such as DILG, PSA, and NYC), and predictive analytics for budget forecasting and program outcome evaluation.
 \end{enumerate}
 \vspace{5mm}
@@ -319,5 +321,5 @@ Treasurer & 3 & 4.42 & 4.00 & 4.33 & 5.00 & 4.44 \\ \hline
 \subsection{Limitations}
 \label{subsec:limitations}
 
-\hspace*{\parindent}The evaluation reached 35 of the 73 to 75 planned respondents, with one IT evaluator and two public viewers, so ratings for those groups are descriptive only. Module 2 was tested by only 8 respondents. Performance was measured under normal use, and load and stress testing were not conducted, so the system's performance and stability when multiple barangays use it simultaneously are not yet verified. The planned approach for such testing is described in Section~4.2.18.6. The QR scan time was measured under the limited trial conditions described in Section~5.3.2 and may not represent every venue.
+\hspace*{\parindent}The evaluation reached 113 respondents against a target of 73 to 75, but SK officials reached only half of their target (15 of 30), public viewers 7 of 10, and only three IT evaluators took part, so ratings for those groups are descriptive only. Youth made up 80\% of the end users, so pooled results mainly reflect youth responses. Module 3 was tested by the fewest respondents (45 of 113). Performance was measured under normal use, and load and stress testing were not conducted, so the system's performance and stability when multiple barangays use it simultaneously are not yet verified. The planned approach for such testing is described in Section~4.2.18.6. The QR scan time was measured under the limited trial conditions described in Section~5.3.2 and may not represent every venue.
 \vspace{5mm}
