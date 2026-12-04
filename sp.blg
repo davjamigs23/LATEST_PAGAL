@@ -18,15 +18,23 @@ A level-1 auxiliary file: chapters/results.aux
 Reallocating 'name_of_file' (item size: 1) to 29 items.
 A level-1 auxiliary file: chapters/recommendations.aux
 Reallocating 'name_of_file' (item size: 1) to 24 items.
-A level-1 auxiliary file: appendices/evaltool.aux
+A level-1 auxiliary file: chapters/conclusion.aux
+Reallocating 'name_of_file' (item size: 1) to 27 items.
+A level-1 auxiliary file: appendices/evalresults.aux
 Reallocating 'name_of_file' (item size: 1) to 23 items.
-A level-1 auxiliary file: appendices/reports.aux
-Reallocating 'name_of_file' (item size: 1) to 18 items.
-A level-1 auxiliary file: appendices/io.aux
-Reallocating 'name_of_file' (item size: 1) to 20 items.
-A level-1 auxiliary file: appendices/code.aux
+A level-1 auxiliary file: appendices/screens.aux
 Reallocating 'name_of_file' (item size: 1) to 26 items.
-A level-1 auxiliary file: appendices/usersguide.aux
+A level-1 auxiliary file: appendices/transcript.aux
+Reallocating 'name_of_file' (item size: 1) to 23 items.
+A level-1 auxiliary file: appendices/letters.aux
+Reallocating 'name_of_file' (item size: 1) to 23 items.
+A level-1 auxiliary file: appendices/testing.aux
+Reallocating 'name_of_file' (item size: 1) to 30 items.
+A level-1 auxiliary file: appendices/datadictionary.aux
+Reallocating 'name_of_file' (item size: 1) to 31 items.
+A level-1 auxiliary file: appendices/evalinstruments.aux
+Reallocating 'name_of_file' (item size: 1) to 23 items.
+A level-1 auxiliary file: appendices/aitools.aux
 Reallocating 'name_of_file' (item size: 1) to 6 items.
 The style file: unsrt.bst
 Reallocating 'name_of_file' (item size: 1) to 11 items.
@@ -35,7 +43,7 @@ A level-1 auxiliary file: misc/vita.aux
 Database file #1: references.bib
 You've used 55 entries,
             1791 wiz_defined-function locations,
-            746 strings with 13598 characters,
+            750 strings with 13713 characters,
 and the built_in function-call counts, 10330 in all, are:
 = -- 883
 > -- 472

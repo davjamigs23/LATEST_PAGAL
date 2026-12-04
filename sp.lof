@@ -2,23 +2,74 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Entity-Relationship Diagram}}{41}{}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Context-Level Data Flow Diagram (DFD Level 0)}}{63}{}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Youth/Program Flow DFD Level 1}}{64}{}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Budget/Program Flow DFD Level 1}}{65}{}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Documents Flow DFD Level 1}}{66}{}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Feedback Flow DFD Level 1}}{66}{}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Social Media and Public Access Flow DFD Level 1}}{67}{}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Use Case Diagram of KABISIG}}{68}{}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Tenant Setup and Account Invitation (Super Admin)}}{70}{}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Leadership Transfer (Super Admin)}}{71}{}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Youth Registration and Verification}}{72}{}%
-\contentsline {figure}{\numberline {4.12}{\ignorespaces Budget Authorization, Allocation, and Expense Recording}}{73}{}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Program Creation and Registration}}{74}{}%
-\contentsline {figure}{\numberline {4.14}{\ignorespaces Attendance}}{75}{}%
-\contentsline {figure}{\numberline {4.15}{\ignorespaces Feedback (Boses ng Kabataan)}}{76}{}%
-\contentsline {figure}{\numberline {4.16}{\ignorespaces Document Approval}}{77}{}%
-\contentsline {figure}{\numberline {4.17}{\ignorespaces Compliance, Analytics, Audit, and Public Transparency}}{78}{}%
-\contentsline {figure}{\numberline {4.18}{\ignorespaces KABISIG Swimlane Diagram}}{79}{}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Entity-Relationship Diagram}}{42}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Context-Level Data Flow Diagram (DFD Level 0)}}{43}{}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Youth/Program Flow DFD Level 1}}{44}{}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Budget/Program Flow DFD Level 1}}{45}{}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Documents Flow DFD Level 1}}{46}{}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Feedback Flow DFD Level 1}}{46}{}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Social Media and Public Access Flow DFD Level 1}}{47}{}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Use Case Diagram of KABISIG}}{48}{}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Tenant Setup and Account Invitation (Super Admin)}}{50}{}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Leadership Transfer (Super Admin)}}{51}{}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Youth Registration and Verification}}{52}{}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Budget Authorization, Allocation, and Expense Recording}}{53}{}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Program Creation and Registration}}{54}{}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Attendance}}{55}{}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Feedback (Boses ng Kabataan)}}{56}{}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Document Approval}}{57}{}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Compliance, Analytics, Audit, and Public Transparency}}{58}{}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces KABISIG Swimlane Diagram}}{59}{}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {A.1}{\ignorespaces Informed consent compliance across all KABISIG evaluation respondents ($113\text { of }113$, $100\%$) under RA 10173}}{97}{}%
+\contentsline {figure}{\numberline {A.2}{\ignorespaces Distribution of KABISIG evaluation respondents by role and stakeholder group ($N = 113$: Chairperson 6, Kagawad 2, Secretary 4, Treasurer 3, Youth 88, Public Viewer 7, IT expert 3)}}{97}{}%
+\contentsline {figure}{\numberline {A.3}{\ignorespaces Age range distribution of KABISIG evaluation participants ($N = 113$)}}{98}{}%
+\contentsline {figure}{\numberline {A.4}{\ignorespaces Self-reported prior experience with digital or online systems ($N = 113$, multiple selections allowed)}}{98}{}%
+\contentsline {figure}{\numberline {A.5}{\ignorespaces Number and percentage of respondents testing each KABISIG module ($N = 113$, multiple selections allowed)}}{99}{}%
+\contentsline {figure}{\numberline {A.6}{\ignorespaces Evaluation ratings for Functional Suitability items across five KABISIG modules, budget/tax calculations, and rule-based features ($n = 3$ responses)}}{100}{}%
+\contentsline {figure}{\numberline {A.7}{\ignorespaces Evaluation ratings for Performance Efficiency items covering page/API response times, PDF generation, QR scanning, and concurrent multi-tenant queries ($n = 3$ responses)}}{100}{}%
+\contentsline {figure}{\numberline {A.8}{\ignorespaces Evaluation ratings for Compatibility items across desktop/mobile browsers and responsive layouts on desktops, tablets, and smartphones ($n = 3$ responses)}}{101}{}%
+\contentsline {figure}{\numberline {A.9}{\ignorespaces Evaluation ratings for Interaction Capability (Usability) items covering role-based menus, dashboards/charts/tables, and validation prompts ($n = 3$ responses)}}{101}{}%
+\contentsline {figure}{\numberline {A.10}{\ignorespaces Evaluation ratings for Reliability items covering runtime stability and session/file upload data integrity ($n = 3$ responses)}}{102}{}%
+\contentsline {figure}{\numberline {A.11}{\ignorespaces Evaluation ratings for Security items covering RBAC/RLS isolation, youth profiles and signed URLs/anonymous feedback, and administrative actions ($n = 3$ responses)}}{102}{}%
+\contentsline {figure}{\numberline {A.12}{\ignorespaces Evaluation ratings for Maintainability items covering the modular three-tier architecture and non-disruptive tenant/committee/role updates ($n = 3$ responses)}}{103}{}%
+\contentsline {figure}{\numberline {A.13}{\ignorespaces Evaluation ratings for Flexibility (labeled Portability in the chart) covering browser-based access and cloud hosting across operating systems ($n = 3$ responses)}}{103}{}%
+\contentsline {figure}{\numberline {A.14}{\ignorespaces Evaluation ratings for Safety items covering duplicate QR/registration/deletion prevention and Zod/frontend input validation ($n = 3$ responses). Safety was not among the eight characteristics analyzed in Section~\ref {sec:iso_25010_software_product_quality_evaluation}.}}{104}{}%
+\contentsline {figure}{\numberline {A.15}{\ignorespaces Chairperson TAM ratings for Perceived Usefulness ($n = 6$)}}{105}{}%
+\contentsline {figure}{\numberline {A.16}{\ignorespaces Chairperson TAM ratings for Perceived Ease of Use ($n = 6$)}}{105}{}%
+\contentsline {figure}{\numberline {A.17}{\ignorespaces Chairperson TAM ratings for Attitude Toward Use ($n = 6$)}}{106}{}%
+\contentsline {figure}{\numberline {A.18}{\ignorespaces Chairperson TAM ratings for Behavioral Intention to Use ($n = 6$)}}{106}{}%
+\contentsline {figure}{\numberline {A.19}{\ignorespaces SK Kagawad TAM ratings for Perceived Usefulness ($n = 2$)}}{107}{}%
+\contentsline {figure}{\numberline {A.20}{\ignorespaces SK Kagawad TAM ratings for Perceived Ease of Use ($n = 2$)}}{107}{}%
+\contentsline {figure}{\numberline {A.21}{\ignorespaces SK Kagawad TAM ratings for Attitude Toward Use ($n = 2$)}}{108}{}%
+\contentsline {figure}{\numberline {A.22}{\ignorespaces SK Kagawad TAM ratings for Behavioral Intention to Use ($n = 2$)}}{108}{}%
+\contentsline {figure}{\numberline {A.23}{\ignorespaces SK Secretary TAM ratings for Perceived Usefulness ($n = 4$)}}{109}{}%
+\contentsline {figure}{\numberline {A.24}{\ignorespaces SK Secretary TAM ratings for Perceived Ease of Use ($n = 4$)}}{109}{}%
+\contentsline {figure}{\numberline {A.25}{\ignorespaces SK Secretary TAM ratings for Attitude Toward Use ($n = 4$)}}{110}{}%
+\contentsline {figure}{\numberline {A.26}{\ignorespaces SK Secretary TAM ratings for Behavioral Intention to Use ($n = 4$)}}{110}{}%
+\contentsline {figure}{\numberline {A.27}{\ignorespaces Treasurer TAM ratings for Perceived Usefulness ($n = 3$)}}{111}{}%
+\contentsline {figure}{\numberline {A.28}{\ignorespaces Treasurer TAM ratings for Perceived Ease of Use ($n = 3$)}}{111}{}%
+\contentsline {figure}{\numberline {A.29}{\ignorespaces Treasurer TAM ratings for Attitude Toward Use ($n = 3$)}}{112}{}%
+\contentsline {figure}{\numberline {A.30}{\ignorespaces Treasurer TAM ratings for Behavioral Intention to Use ($n = 3$)}}{112}{}%
+\contentsline {figure}{\numberline {A.31}{\ignorespaces TAM ratings for Perceived Usefulness (PU) across Digital Youth ID registration, program updates, \textit {Boses ng Kabataan}, and community polls/resolutions ($n = 88$)}}{113}{}%
+\contentsline {figure}{\numberline {A.32}{\ignorespaces TAM ratings for Perceived Ease of Use (PEOU) across account/ID registration, navigation menus/Digital Youth ID screen, program/poll/feedback workflows, and error/confusion handling ($n = 88$)}}{113}{}%
+\contentsline {figure}{\numberline {A.33}{\ignorespaces TAM ratings for Attitude Toward Use (ATU) across general attitude, SK governance and community engagement value, and enjoyment of using KABISIG ($n = 88$)}}{114}{}%
+\contentsline {figure}{\numberline {A.34}{\ignorespaces TAM ratings for Behavioral Intention to Use (BIU) across intention upon barangay deployment, continued use for SK activities/transactions, and recommendation to SK councils and youth members ($n = 88$)}}{114}{}%
+\contentsline {figure}{\numberline {A.35}{\ignorespaces TAM ratings for Perceived Usefulness (PU) covering Public Transparency Dashboard usability, updates on completed activities, access to approved resolutions/ABYIP plans/financial records, and public trust ($n = 7$ responses per item)}}{115}{}%
+\contentsline {figure}{\numberline {A.36}{\ignorespaces TAM ratings for Perceived Ease of Use (PEOU) covering Public Transparency Dashboard access, public budget charts/expenditure tallies/accomplishment summaries, barangay announcements/program reports, and absence of broken links ($n = 7$ responses per item)}}{115}{}%
+\contentsline {figure}{\numberline {A.37}{\ignorespaces TAM ratings for Attitude Toward Use (ATU) covering positive attitude toward KABISIG, SK governance and community engagement value, and enjoyment of using the system ($n = 7$ responses per item)}}{116}{}%
+\contentsline {figure}{\numberline {A.38}{\ignorespaces TAM ratings for Behavioral Intention to Use (BIU) covering intention to use upon barangay deployment, continued use for SK activities/transactions, and recommendation to SK councils and youth members ($n = 7$ responses per item)}}{116}{}%
+\contentsline {figure}{\numberline {A.39}{\ignorespaces Qualitative responses on major strengths of KABISIG (part 1, $n = 10$)}}{117}{}%
+\contentsline {figure}{\numberline {A.40}{\ignorespaces Qualitative responses on major strengths of KABISIG (part 2, $n = 10$)}}{118}{}%
+\contentsline {figure}{\numberline {A.41}{\ignorespaces Qualitative responses on features or performance aspects needing improvement before deployment ($n = 7$)}}{119}{}%
+\contentsline {figure}{\numberline {A.42}{\ignorespaces Qualitative responses on encountered errors, confusing steps, or missing features ($n = 6$)}}{120}{}%
+\contentsline {figure}{\numberline {A.43}{\ignorespaces Qualitative responses on other comments or suggestions (part 1, $n = 12$)}}{121}{}%
+\contentsline {figure}{\numberline {A.44}{\ignorespaces Qualitative responses on other comments or suggestions (part 2, $n = 12$)}}{122}{}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
