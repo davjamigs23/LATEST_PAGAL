@@ -67,6 +67,64 @@
 \contentsline {figure}{\numberline {A.43}{\ignorespaces Qualitative responses on other comments or suggestions (part 1, $n = 12$)}}{121}{}%
 \contentsline {figure}{\numberline {A.44}{\ignorespaces Qualitative responses on other comments or suggestions (part 2, $n = 12$)}}{122}{}%
 \addvspace {10\p@ }
+\contentsline {figure}{\numberline {B.1}{\ignorespaces The KABISIG public landing page.}}{124}{}%
+\contentsline {figure}{\numberline {B.2}{\ignorespaces The Public Barangay Directory, showing active officials with PII masked (RA 10173 compliance).}}{125}{}%
+\contentsline {figure}{\numberline {B.3}{\ignorespaces The city-wide AIP budget and expenditure dashboard for public financial transparency.}}{126}{}%
+\contentsline {figure}{\numberline {B.4}{\ignorespaces The anonymized Youth Demographics \& Program Accomplishments dashboard.}}{126}{}%
+\contentsline {figure}{\numberline {B.5}{\ignorespaces The SK Full Public Disclosure (FPD) Board, showing approved resolutions.}}{127}{}%
+\contentsline {figure}{\numberline {B.6}{\ignorespaces The Municipal Public Auditing Desk for tracking actual transactions and supplier payees.}}{127}{}%
+\contentsline {figure}{\numberline {B.7}{\ignorespaces The Public Announcements feed for community notices and updates.}}{128}{}%
+\contentsline {figure}{\numberline {B.8}{\ignorespaces The public Youth Registration form with automated sector logic and PWD/Solo Parent flags.}}{129}{}%
+\contentsline {figure}{\numberline {B.9}{\ignorespaces The hard authentication gate blocking unverified Youth accounts.}}{129}{}%
+\contentsline {figure}{\numberline {B.10}{\ignorespaces The Youth Dashboard overview.}}{130}{}%
+\contentsline {figure}{\numberline {B.11}{\ignorespaces The Youth Roster, enforcing the 3-field privacy allowlist.}}{131}{}%
+\contentsline {figure}{\numberline {B.12}{\ignorespaces The Youth Programs \& Activities page.}}{132}{}%
+\contentsline {figure}{\numberline {B.13}{\ignorespaces The Digital Youth ID within the My Profile tab containing the QR code.}}{133}{}%
+\contentsline {figure}{\numberline {B.14}{\ignorespaces The Boses ng Kabataan feedback form.}}{134}{}%
+\contentsline {figure}{\numberline {B.15}{\ignorespaces The Active Community Polls and Resolutions tab.}}{135}{}%
+\contentsline {figure}{\numberline {B.16}{\ignorespaces The Youth's Confirmed Participation and Event Passes with QR codes.}}{135}{}%
+\contentsline {figure}{\numberline {B.17}{\ignorespaces The Youth Notification dropdown.}}{136}{}%
+\contentsline {figure}{\numberline {B.18}{\ignorespaces The SK Chairperson Dashboard.}}{136}{}%
+\contentsline {figure}{\numberline {B.19}{\ignorespaces The Youth Management Registry, demonstrating the atomic bulk approval feature.}}{137}{}%
+\contentsline {figure}{\numberline {B.20}{\ignorespaces The Katipunan ng Kabataan Profile Verification modal displaying the Digital Youth ID.}}{138}{}%
+\contentsline {figure}{\numberline {B.21}{\ignorespaces The Youth Engagement History modal tracking past registrations, attendance, and feedback.}}{139}{}%
+\contentsline {figure}{\numberline {B.22}{\ignorespaces The SK Chairperson notification dropdown for pending approvals.}}{139}{}%
+\contentsline {figure}{\numberline {B.23}{\ignorespaces The Program \& Projects management list.}}{140}{}%
+\contentsline {figure}{\numberline {B.24}{\ignorespaces The Program Calendar View for visualizing schedules and preventing conflicts.}}{140}{}%
+\contentsline {figure}{\numberline {B.25}{\ignorespaces The Create Program form.}}{141}{}%
+\contentsline {figure}{\numberline {B.26}{\ignorespaces The Budget Management view showing the Remaining SK Budget.}}{141}{}%
+\contentsline {figure}{\numberline {B.27}{\ignorespaces The Document Approval desk.}}{142}{}%
+\contentsline {figure}{\numberline {B.28}{\ignorespaces The Compose Announcement form.}}{142}{}%
+\contentsline {figure}{\numberline {B.29}{\ignorespaces The human-readable Audit Log.}}{143}{}%
+\contentsline {figure}{\numberline {B.30}{\ignorespaces The Restricted Users management tab.}}{144}{}%
+\contentsline {figure}{\numberline {B.31}{\ignorespaces The System Parameters Settings for Facebook Integration.}}{144}{}%
+\contentsline {figure}{\numberline {B.32}{\ignorespaces The Chairperson Reports page for generating official council documents.}}{145}{}%
+\contentsline {figure}{\numberline {B.33}{\ignorespaces The SK Kagawad Dashboard.}}{146}{}%
+\contentsline {figure}{\numberline {B.34}{\ignorespaces The live camera QR scanner for real-time attendance tracking.}}{147}{}%
+\contentsline {figure}{\numberline {B.35}{\ignorespaces The SK Kagawad Programs \& Initiatives directory.}}{147}{}%
+\contentsline {figure}{\numberline {B.36}{\ignorespaces The SK Kagawad Feedback Desk for responding to youth concerns.}}{148}{}%
+\contentsline {figure}{\numberline {B.37}{\ignorespaces The Council Legislative Resolutions Panel for authoring and tracking municipal resolutions.}}{149}{}%
+\contentsline {figure}{\numberline {B.38}{\ignorespaces The SK Treasurer Dashboard.}}{150}{}%
+\contentsline {figure}{\numberline {B.39}{\ignorespaces The Log Ledger form for recording expenses.}}{151}{}%
+\contentsline {figure}{\numberline {B.40}{\ignorespaces The Council Property Inventory tab.}}{151}{}%
+\contentsline {figure}{\numberline {B.41}{\ignorespaces The main Annual Investment Plan (AIP) and Program Budget Allocation view.}}{152}{}%
+\contentsline {figure}{\numberline {B.42}{\ignorespaces The Financial Statements \& Reports page aligned with COA Circular No. 2019-001.}}{152}{}%
+\contentsline {figure}{\numberline {B.43}{\ignorespaces The SK Secretary Dashboard.}}{153}{}%
+\contentsline {figure}{\numberline {B.44}{\ignorespaces The Document Repository.}}{154}{}%
+\contentsline {figure}{\numberline {B.45}{\ignorespaces The detailed Youth Records view.}}{154}{}%
+\contentsline {figure}{\numberline {B.46}{\ignorespaces Administrative Reports: Program Attendance Sheets.}}{155}{}%
+\contentsline {figure}{\numberline {B.47}{\ignorespaces Administrative Reports: Constituent Resident Lists.}}{155}{}%
+\contentsline {figure}{\numberline {B.48}{\ignorespaces Administrative Reports: Accomplishment Reports.}}{156}{}%
+\contentsline {figure}{\numberline {B.49}{\ignorespaces Administrative Reports: DILG Compliance Docs.}}{156}{}%
+\contentsline {figure}{\numberline {B.50}{\ignorespaces Administrative Reports: Session Minutes.}}{157}{}%
+\contentsline {figure}{\numberline {B.51}{\ignorespaces Administrative Reports: Document Vault.}}{157}{}%
+\contentsline {figure}{\numberline {B.52}{\ignorespaces The Super Admin City-Wide Oversight Dashboard.}}{158}{}%
+\contentsline {figure}{\numberline {B.53}{\ignorespaces The Barangay Management table for overseeing all 27 barangays.}}{159}{}%
+\contentsline {figure}{\numberline {B.54}{\ignorespaces The Manage Credentials search interface.}}{160}{}%
+\contentsline {figure}{\numberline {B.55}{\ignorespaces The Email Management \& History modal displaying a detailed audit trail.}}{161}{}%
+\contentsline {figure}{\numberline {B.56}{\ignorespaces The Valid ID viewer displaying Front and Back IDs via time-limited signed URLs.}}{162}{}%
+\contentsline {figure}{\numberline {B.57}{\ignorespaces The City-Wide Federation Analytics dashboard.}}{163}{}%
+\contentsline {figure}{\numberline {B.58}{\ignorespaces The Super Admin notification dropdown showing high-priority budget alerts.}}{164}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
